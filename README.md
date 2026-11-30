@@ -1,4 +1,4 @@
-# هُدى | Houda — Android prototype v0.3
+# هُدى | Hoda — Android prototype v0.3
 
 ## وظائف مضافة في هذا الإصدار
 - واجهة عربية RTL وأقسام التطبيق.
